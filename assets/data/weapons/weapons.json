@@ -1,0 +1,19 @@
+[
+ {
+  "id": "pistol",
+  "name": "Survivor Pistol",
+  "damage": 12,
+  "fireRate": 3.0,
+  "magazine": 8,
+  "reloadDuration": 1.0,
+  "projectileSpeed": 620,
+  "spread": 0.0,
+  "range": 900,
+  "autoFire": true,
+  "reserveStart": 64,
+  "ammoPickup": 24,
+  "sfxShoot": "sfx/shoot.wav",
+  "sfxReload": "sfx/reload.wav",
+  "sfxEmpty": "sfx/empty.wav"
+ }
+]

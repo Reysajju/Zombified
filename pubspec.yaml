@@ -1,0 +1,46 @@
+name: zombified
+description: "Zombified - 2D side-scrolling zombie action game. Flutter + Flame."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# All versions pinned (see README.md "Pinned toolchain").
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: 1.38.2
+  flame_audio: 2.12.2
+  shared_preferences: 2.5.6
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/effects/
+    - assets/images/enemies/
+    - assets/images/hero/
+    - assets/images/props/
+    - assets/images/tiles/
+    - assets/images/ui/
+    - assets/audio/sfx/
+    - assets/audio/music/
+    - assets/data/
+    - assets/data/levels/
+    - assets/data/enemies/
+    - assets/data/weapons/
+
+# Pre-jni pinned Android plugin versions: the newest shared_preferences_android
+# and path_provider_android pull in package:jni (native CMake/NDK build), which
+# this game does not need (pure Dart/Kotlin plugins work fine at these pins).
+dependency_overrides:
+  shared_preferences_android: 2.3.2
+  path_provider_android: 2.2.10

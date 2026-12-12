@@ -1,0 +1,86 @@
+[
+ {
+  "id": "walker",
+  "name": "Walker",
+  "sprite": "enemies/walker.png",
+  "frames": 2,
+  "size": [
+   40,
+   48
+  ],
+  "health": 30,
+  "speed": 40,
+  "damage": 10,
+  "attackRange": 40,
+  "attackCooldown": 0.9,
+  "detectRange": 260,
+  "xp": 10,
+  "coinDrop": 5,
+  "chanceCoinDrop": 0.5,
+  "stepTime": 0.35
+ },
+ {
+  "id": "runner",
+  "name": "Runner",
+  "sprite": "enemies/runner.png",
+  "frames": 2,
+  "size": [
+   40,
+   48
+  ],
+  "health": 18,
+  "speed": 130,
+  "damage": 8,
+  "attackRange": 40,
+  "attackCooldown": 0.7,
+  "detectRange": 340,
+  "xp": 15,
+  "coinDrop": 8,
+  "chanceCoinDrop": 0.6,
+  "stepTime": 0.14
+ },
+ {
+  "id": "brute",
+  "name": "Brute",
+  "sprite": "enemies/brute.png",
+  "frames": 2,
+  "size": [
+   56,
+   62
+  ],
+  "health": 120,
+  "speed": 28,
+  "damage": 25,
+  "attackRange": 52,
+  "attackCooldown": 1.2,
+  "detectRange": 240,
+  "xp": 40,
+  "coinDrop": 25,
+  "chanceCoinDrop": 1.0,
+  "stepTime": 0.5
+ },
+ {
+  "id": "boss",
+  "name": "Outbreak Brute",
+  "sprite": "enemies/boss.png",
+  "frames": 6,
+  "size": [
+   84,
+   92
+  ],
+  "health": 350,
+  "speed": 34,
+  "damage": 30,
+  "attackRange": 90,
+  "attackCooldown": 1.4,
+  "detectRange": 400,
+  "xp": 200,
+  "coinDrop": 120,
+  "chanceCoinDrop": 1.0,
+  "dashSpeed": 260,
+  "dashDamage": 34,
+  "slamDamage": 40,
+  "phase2At": 0.5,
+  "stepTime": 0.4
+ }
+]
